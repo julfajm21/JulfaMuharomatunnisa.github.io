@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <!-- settingan dasar web -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Julfa Muharomatunnisa">
+    <title>CV - Julfa Muharomatunnisa</title>
+
+    <!-- panggil bootstrap, icon, sama font dari internet -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- css custom tema kuning navy -->
+    <style>
+        :root { --navy: #1a365d; --yellow: #ffd700; }
+        body { background: #f7fafc; font-family: 'Poppins', sans-serif; color: #2d3748; }
+        .profile-header { background: linear-gradient(135deg, var(--navy), #2c5282); color: white; padding: 80px 20px 50px; text-align: center; border-radius: 20px 20px 0 0; }
+        .profile-img { width: 160px; height: 160px; border-radius: 50%; border: 6px solid var(--yellow); object-fit: cover; margin-bottom: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+        .profile-card { background: white; border-radius: 20px; box-shadow: 0 20px 60px rgba(0,0,0,0.1); margin: 30px 0; overflow: hidden; }
+        .section-title { color: var(--navy); font-weight: 700; margin-top: 40px; margin-bottom: 25px; padding-bottom: 12px; border-bottom: 4px solid var(--yellow); display: inline-block; }
+        .skill-card { background: #fffdf5; border: 2px solid #fff3b0; border-radius: 15px; padding: 20px; height: 100%; transition: all 0.3s; }
+        .skill-card:hover { transform: translateY(-5px); border-color: var(--yellow); }
+        .skill-icon { font-size: 2rem; color: var(--navy); background: var(--yellow); width: 50px; height: 50px; border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 15px; }
+        .tool-badge { display: inline-block; background: var(--navy); color: var(--yellow); padding: 5px 12px; border-radius: 20px; margin: 3px; font-size: 0.8rem; font-weight: 600; }
+        .lang-bar { height: 8px; background: #e2e8f0; border-radius: 10px; margin-top: 10px; }
+        .lang-fill { height: 100%; background: var(--yellow); border-radius: 10px; }
+        .gallery-img { width: 100%; height: 220px; object-fit: cover; border-radius: 15px; border: 3px solid white; box-shadow: 0 8px 20px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .gallery-img:hover { transform: scale(1.03); }
+        .table thead { background: var(--navy) !important; }
+        .table th { color: var(--yellow) !important; font-weight: 600; }
+        .list-group-item { border-left: 4px solid var(--yellow); margin-bottom: 8px; border-radius: 8px !important; }
+        .social-card { background: white; border: 2px solid #fff3b0; border-radius: 20px; padding: 25px 15px; transition: all 0.3s; text-decoration: none; color: #333; display: block; height: 100%; }
+        .social-card:hover { background: var(--navy); color: var(--yellow) !important; transform: translateY(-5px); }
+        .navbar-custom { background: var(--navy) !important; }
+        .navbar-custom .navbar-brand, .navbar-custom .nav-link { color: white !important; font-weight: 500; }
+        .navbar-custom .nav-link:hover { color: var(--yellow) !important; }
+        mark { background: var(--yellow); padding: 2px 6px; border-radius: 5px; color: var(--navy); }
+        footer { background: var(--navy); color: white; padding: 25px 0; margin-top: 50px; }
+        footer strong { color: var(--yellow); }
+    </style>
+</head>
+<body>
+
+<!-- menu navigasi atas -->
+<nav class="navbar navbar-expand-lg navbar-custom sticky-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#home"><i class="bi bi-stars"></i> CV Julfa</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+                <li class="nav-item"><a class="nav-link" href="#tools">Tools</a></li>
+                <li class="nav-item"><a class="nav-link" href="#pendidikan">Pendidikan</a></li>
+                <li class="nav-item"><a class="nav-link" href="#pengalaman">Pengalaman</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+                <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="profile-card" id="home">
+
+        <!-- header atas -->
+        <div class="profile-header">
+            <!-- foto profil (jangan lupa file fotonya taruh di folder yang sama) -->
+            <img src="foto-julfa.jpeg" alt="Foto Julfa" class="profile-img">
+            <h1 class="fw-bold mb-3">Julfa Muharomatunnisa</h1>
+            <p class="lead mb-0">
+                <span style="background: var(--yellow); color: var(--navy); padding: 8px 20px; border-radius: 25px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; font-size: 0.85rem;">
+                    Informatics Student | Aspiring Data Scientist
+                </span>
+            </p>
+        </div>
+
+        <div class="p-4 p-md-5">
+
+            <!-- bagian tentang aku -->
+            <section id="about">
+                <h2 class="section-title">Tentang Saya</h2>
+                <p>
+                    Halo, saya <mark><strong>Julfa Muharomatunnisa</strong></mark>, mahasiswa <em>Teknik Informatika</em> 
+                    semester 4 di <u>Universitas Siber Asia</u>. Saya memiliki minat kuat untuk mendalami bidang 
+                    <b>Data Science</b> dan <abbr title="Artificial Intelligence">AI</abbr>. Saat ini, saya berfokus memperkuat 
+                    logika dan dasar pemrograman sebagai fondasi utama. Di luar <i>coding</i>, saya juga mengeksplorasi 
+                    <i>digital content</i> untuk visualisasi data.
+                </p>
+                <p>
+                    Selain akademis, saya bekerja secara reguler sebagai <strong>Sales Promotion Girl (SPG)</strong>. 
+                    Pengalaman ini, berpadu dengan latar belakang organisasi, secara praktis mengasah kemampuan komunikasi, 
+                    kerja sama tim, dan manajemen waktu. Saya memegang prinsip pembelajaran bertahap dan terus memadukan 
+                    pola pikir analitis IT dengan keterampilan interpersonal untuk menghadapi dunia profesional.
+                </p>
+            </section>
+
+            <!-- bagian tools & bahasa -->
+            <section id="tools">
+                <h2 class="section-title">Tools & Tech Stack</h2>
+                <p class="text-muted mb-4">Perangkat dan teknologi yang saya gunakan untuk menunjang produktivitas:</p>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="bi bi-code-slash"></i></div>
+                            <h6 class="fw-bold">Web</h6>
+                            <span class="tool-badge">HTML</span>
+                            <span class="tool-badge">CSS</span>
+                            <span class="tool-badge">Bootstrap</span>
+                            <span class="tool-badge">VS Code</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="bi bi-bar-chart-line"></i></div>
+                            <h6 class="fw-bold">Data & Admin</h6>
+                            <span class="tool-badge">Excel</span>
+                            <span class="tool-badge">Sheets</span>
+                            <span class="tool-badge">Word</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="bi bi-palette"></i></div>
+                            <h6 class="fw-bold">Design</h6>
+                            <span class="tool-badge">Canva</span>
+                            <span class="tool-badge">CapCut</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="bi bi-lightning-charge"></i></div>
+                            <h6 class="fw-bold">Produktivitas</h6>
+                            <span class="tool-badge">Notion</span>
+                            <span class="tool-badge">Workspace</span>
+                            <span class="tool-badge">Zoom</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- bahasa -->
+                <div class="row g-3 mt-4">
+                    <div class="col-md-4">
+                        <div class="skill-card text-center">
+                            <h6 class="fw-bold">Indonesia</h6>
+                            <small>Native</small>
+                            <div class="lang-bar"><div class="lang-fill" style="width: 100%;"></div></div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="skill-card text-center">
+                            <h6 class="fw-bold">Inggris</h6>
+                            <small>Pasif</small>
+                            <div class="lang-bar"><div class="lang-fill" style="width: 60%;"></div></div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="skill-card text-center">
+                            <h6 class="fw-bold">Sunda</h6>
+                            <small>Aktif</small>
+                            <div class="lang-bar"><div class="lang-fill" style="width: 95%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- tabel biodata -->
+            <section id="data-diri">
+                <h2 class="section-title">Data Pribadi</h2>
+                <table class="table table-bordered table-striped">
+                    <tbody>
+                        <tr><th width="30%">Nama Lengkap</th><td>Julfa Muharomatunnisa</td></tr>
+                        <tr><th>Tempat, Tanggal Lahir</th><td>Cianjur, 21 Maret 2004</td></tr>
+                        <tr><th>Email</th><td>julfajm2103@gmail.com</td></tr>
+                        <tr><th>No. WhatsApp</th><td>087847464728</td></tr>
+                        <tr><th>Domisili</th><td>Sumedang Utara, Kab. Sumedang, Jawa Barat</td></tr>
+                        <tr><th>Status</th><td>Mahasiswa & Profesional</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- tabel riwayat sekolah -->
+            <section id="pendidikan">
+                <h2 class="section-title">Pendidikan</h2>
+                <table class="table table-hover">
+                    <thead>
+                        <tr><th>Tahun</th><th>Jenjang</th><th>Institusi</th><th>Jurusan</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Okt 2025 - Now</td><td>S1 (PJJ)</td><td>Univ. Siber Asia</td><td>T. Informatika</td></tr>
+                        <tr><td>2023 - 2025</td><td>S1</td><td>Univ. Suryakancana</td><td>T. Informatika</td></tr>
+                        <tr><td>2019 - 2022</td><td>SMA</td><td>MAN 1 Cianjur</td><td>IPA</td></tr>
+                        <tr><td>2016 - 2019</td><td>SMP</td><td>SMP Pasundan Cianjur</td><td>-</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- list pengalaman (bahasa sudah dibuat formal & profesional) -->
+            <section id="pengalaman">
+                <h2 class="section-title">Pengalaman</h2>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">
+                        <strong>Sales Promotion Girl (SPG)</strong> - PT Yakult Indonesia Persada
+                        <br><small class="text-muted">2025 - Sekarang</small>
+                        <br>Mengasah kemampuan komunikasi persuasif dan negosiasi langsung dengan konsumen. Bekerja di perusahaan multinasional ini melatih kedisiplinan terhadap SOP serta mental berorientasi pada target.
+                    </li>
+                    <li class="list-group-item">
+                        <strong>Sales Promotion Girl (SPG)</strong> - Indo Super Grosir
+                        <br><small class="text-muted">2022 - 2023</small>
+                        <br>Pengalaman awal di lapangan yang melatih adaptabilitas menghadapi berbagai karakter pelanggan, serta kemampuan pemecahan masalah di lingkungan kerja yang dinamis.
+                    </li>
+                    <li class="list-group-item">
+                        <strong>Sekretaris II OSIS</strong> - MAN 1 Cianjur 
+                        <br><small class="text-muted">2020 - 2021</small>
+                        <br>Bertanggung jawab atas administrasi, notulensi, dan pengarsipan. Peran ini membangun fondasi ketelitian dalam <em>manajemen data</em> yang kini mendukung minat saya di bidang <b>Data Science</b>.
+                    </li>
+                </ul>
+            </section>
+
+            <!-- list keahlian (konteks penjelasan dibuat formal & elegan) -->
+            <section id="keahlian">
+                <h2 class="section-title">Keahlian</h2>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <h5>💻 Hard Skills</h5>
+                        <ul class="list-group">
+                            <li class="list-group-item">🧠 <strong>Logika Algoritma</strong> <br><small>(Fokus utama studi Teknik Informatika)</small></li>
+                            <li class="list-group-item">📊 <strong>Pengelolaan Data</strong> <br><small>(Hasil pengalaman administrasi & pengarsipan)</small></li>
+                            <li class="list-group-item">🌐 <strong>Web Programming</strong> <br><small>(Implementasi HTML, CSS, dan Bootstrap)</small></li>
+                            <li class="list-group-item">🎨 <strong>Digital Content</strong> <br><small>(Eksplorasi desain visual & media kreatif)</small></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <h5>🤝 Soft Skills</h5>
+                        <ul class="list-group">
+                            <li class="list-group-item">🗣️ <strong>Komunikasi Persuasif</strong> <br><small>(Terlatih melalui interaksi profesional dengan konsumen)</small></li>
+                            <li class="list-group-item">⏱️ <strong>Manajemen Waktu</strong> <br><small>(Menyeimbangkan pekerjaan reguler dan studi PJJ)</small></li>
+                            <li class="list-group-item">🏕️ <strong>Ketahanan Mental</strong> <br><small>(Dibentuk melalui hobi pendakian & kegiatan alam)</small></li>
+                            <li class="list-group-item">🔍 <strong>Detail-Oriented</strong> <br><small>(Kebiasaan teliti dalam pengelolaan dokumen)</small></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- galeri hobi -->
+            <section id="galeri">
+                <h2 class="section-title">Galeri Hobi</h2>
+                <div class="row mt-3">
+                    <!-- foto 1 (sudah ditambahkan class gallery-img) -->
+                    <div class="col-md-4 mb-4">
+                        <img src="hobi1.jpeg" alt="Pendakian" class="gallery-img">
+                        <p class="text-center mt-2"><strong>Pendakian</strong></p>
+                    </div>
+                    <!-- foto 2 -->
+                    <div class="col-md-4 mb-4">
+                        <img src="hobi2.jpeg" alt="Baca" class="gallery-img">
+                        <p class="text-center mt-2"><strong>Membaca</strong></p>
+                    </div>
+                    <!-- foto 3 -->
+                    <div class="col-md-4 mb-4">
+                        <img src="hobi3.jfif" alt="Nonton" class="gallery-img">
+                        <p class="text-center mt-2"><strong>Sinema</strong></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- link sosmed & email -->
+            <section id="kontak" class="mt-4">
+                <h2 class="section-title">Kontak</h2>
+                <div class="row mt-4 text-center g-3">
+                    <div class="col-md-4">
+                        <a href="https://www.linkedin.com/in/julfa-muharomatunnisa-8999b82b6?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-card">
+                            <i class="bi bi-linkedin" style="font-size: 2.5rem; color: #0077B5;"></i>
+                            <h5 class="mt-2 fw-bold">LinkedIn</h5>
+                        </a>
+                    </div>
+                    <div class="col-md-4">
+                        <a href="https://www.instagram.com/_jlfaa?igsh=cGNsZ2o3cDlzbnNs" target="_blank" class="social-card">
+                            <i class="bi bi-instagram" style="font-size: 2.5rem; color: #E1306C;"></i>
+                            <h5 class="mt-2 fw-bold">Instagram</h5>
+                        </a>
+                    </div>
+                    <div class="col-md-4">
+                        <a href="mailto:julfajm2103@gmail.com" class="social-card">
+                            <i class="bi bi-envelope-fill" style="font-size: 2.5rem; color: #EA4335;"></i>
+                            <h5 class="mt-2 fw-bold">Email</h5>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+</div>
+
+<!-- footer -->
+<footer>
+    <div class="container">
+        <p class="mb-0">&copy; 2026 <strong>Julfa Muharomatunnisa</strong> - UTS Pemweb</p>
+    </div>
+</footer>
+
+<!-- script biar scrollnya halus -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+        });
+    });
+</script>
+
+</body>
+</html>
